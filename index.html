@@ -1,175 +1,254 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="{{lang}}">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <!-- The site owns its theme via the toggle; theme-color is kept in sync in JS. -->
-    <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#13161c" />
-
-    <title>Lê Ngọc Gia Huy (Le Ngoc Gia Huy) — AI Engineer at Intel</title>
-    <meta
-      name="description"
-      content="Lê Ngọc Gia Huy (Le Ngoc Gia Huy) is an AI Engineer at Intel building agentic AI systems — LLM agents, RAG, computer vision, robotics, and AIoT products."
-    />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
     <meta name="author" content="Lê Ngọc Gia Huy" />
-    <link rel="canonical" href="https://breslee1707.github.io/" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="google-site-verification" content="Fu8_EyD8jwxBfB5Do8YCSoyWS1gku8cxzDAu3JlbGDE" />
+    <link rel="canonical" href="{{url}}" />
+    <link rel="alternate" hreflang="en" href="https://breslee1707.github.io/" />
+    <link rel="alternate" hreflang="vi" href="https://breslee1707.github.io/vi/" />
+    <link rel="alternate" hreflang="x-default" href="https://breslee1707.github.io/" />
+    <meta name="theme-color" content="#8f9497" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
-    <!-- Open Graph -->
     <meta property="og:type" content="profile" />
-    <meta property="og:url" content="https://breslee1707.github.io/" />
-    <meta property="og:title" content="Lê Ngọc Gia Huy (Le Ngoc Gia Huy) — AI Engineer at Intel" />
-    <meta
-      property="og:description"
-      content="AI Engineer at Intel and co-founder of Code4life. Agentic AI, RAG systems, computer vision, robotics, and AIoT — from prototype to production."
-    />
+    <meta property="og:url" content="{{url}}" />
+    <meta property="og:site_name" content="Lê Ngọc Gia Huy" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{ogDescription}}" />
     <meta property="og:image" content="https://breslee1707.github.io/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Lê Ngọc Gia Huy — AI Engineer at Intel, agentic AI systems" />
-    <meta property="og:locale" content="en_US" />
-    <meta property="og:locale:alternate" content="vi_VN" />
-    <meta property="profile:first_name" content="Gia Huy" />
-    <meta property="profile:last_name" content="Lê" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta property="og:locale" content="{{locale}}" />
+    <meta property="og:locale:alternate" content="{{otherLocale}}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Lê Ngọc Gia Huy (Le Ngoc Gia Huy) — AI Engineer at Intel" />
-    <meta name="twitter:description" content="Agentic AI, RAG systems, computer vision, robotics, and AIoT — from prototype to production." />
-    <meta name="twitter:image" content="https://breslee1707.github.io/assets/og-image.png" />
+
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/big-shoulders/files/big-shoulders-latin-wght-normal.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource-variable/big-shoulders/files/big-shoulders-vietnamese-wght-normal.woff2" />
+    <link rel="stylesheet" href="/src/style.css" />
 
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "Person",
-            "@id": "https://breslee1707.github.io/#person",
-            "name": "Le Ngoc Gia Huy",
-            "alternateName": ["Lê Ngọc Gia Huy", "Gia Huy Lê", "Huy Lê"],
-            "givenName": "Gia Huy",
-            "additionalName": "Ngọc",
-            "familyName": "Lê",
-            "url": "https://breslee1707.github.io/",
-            "image": "https://breslee1707.github.io/assets/portrait.jpg",
-            "jobTitle": "AI Engineer",
-            "worksFor": {
-              "@type": "Organization",
-              "name": "Intel",
-              "url": "https://www.intel.com/"
-            },
-            "alumniOf": {
-              "@type": "CollegeOrUniversity",
-              "name": "Ho Chi Minh City University of Technology and Education (HCMUTE)",
-              "url": "https://hcmute.edu.vn/",
-              "department": "Robotics and Artificial Intelligence"
-            },
-            "award": [
-              "1st Prize — Advantech AIoT InnoWorks 2022 (smartwatch stroke early-warning system)",
-              "Top Graduation Project Score — Robotics & AI, HCMUTE, semester 2 of 2024–2025"
-            ],
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Ho Chi Minh City",
-              "addressCountry": "VN"
-            },
-            "nationality": { "@type": "Country", "name": "Vietnam" },
-            "sameAs": [
-              "https://www.linkedin.com/in/lengocgiahuy1810/",
-              "https://www.tiktok.com/@huyg.ai",
-              "https://github.com/breslee1707"
-            ],
-            "knowsAbout": [
-              "Agentic AI",
-              "AI Agents",
-              "LLM Agents",
-              "LangGraph",
-              "Model Context Protocol (MCP)",
-              "Retrieval-Augmented Generation (RAG)",
-              "Large Language Models",
-              "Artificial Intelligence",
-              "Computer Vision",
-              "Robotics",
-              "Edge AI",
-              "AIoT"
-            ]
+            "@type": "ProfilePage",
+            "@id": "{{url}}#page",
+            "url": "{{url}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{lang}}",
+            "dateModified": "2026-12-23T12:00:00+07:00",
+            "isPartOf": { "@id": "https://breslee1707.github.io/#website" },
+            "mainEntity": { "@id": "https://breslee1707.github.io/#person" }
           },
           {
             "@type": "WebSite",
             "@id": "https://breslee1707.github.io/#website",
             "url": "https://breslee1707.github.io/",
-            "name": "Lê Ngọc Gia Huy — AI Engineer Portfolio",
-            "inLanguage": "en",
+            "name": "Lê Ngọc Gia Huy",
+            "alternateName": ["Le Ngoc Gia Huy", "HuyG AI"],
+            "inLanguage": ["en", "vi"],
             "publisher": { "@id": "https://breslee1707.github.io/#person" }
           },
           {
-            "@type": "ProfilePage",
-            "@id": "https://breslee1707.github.io/#profilepage",
+            "@type": "Person",
+            "@id": "https://breslee1707.github.io/#person",
+            "name": "Lê Ngọc Gia Huy",
+            "alternateName": ["Le Ngoc Gia Huy", "Gia Huy Lê", "HuyG", "HuyG AI", "huyg.ai"],
+            "givenName": "Gia Huy",
+            "familyName": "Lê",
+            "description": "{{description}}",
             "url": "https://breslee1707.github.io/",
-            "name": "Lê Ngọc Gia Huy (Le Ngoc Gia Huy) — AI Engineer at Intel",
-            "isPartOf": { "@id": "https://breslee1707.github.io/#website" },
-            "mainEntity": { "@id": "https://breslee1707.github.io/#person" },
-            "inLanguage": "en"
+            "image": "https://breslee1707.github.io/assets/portrait.jpg",
+            "jobTitle": "AI Engineer",
+            "worksFor": { "@type": "Organization", "name": "Intel", "url": "https://www.intel.com/" },
+            "alumniOf": { "@type": "CollegeOrUniversity", "name": "Ho Chi Minh City University of Technology and Education (HCMUTE)", "url": "https://hcmute.edu.vn/" },
+            "award": ["First prize, Advantech AIoT InnoWorks 2022", "Highest-scoring graduation project in Robotics and AI, HCMUTE, semester 2 of 2024-2025"],
+            "address": { "@type": "PostalAddress", "addressLocality": "Ho Chi Minh City", "addressCountry": "VN" },
+            "knowsAbout": ["Artificial intelligence", "AI agents", "Large language models", "Retrieval-augmented generation", "Model Context Protocol", "LangGraph", "Computer vision", "Edge AI", "OpenVINO", "TensorFlow Lite", "Robotics", "AI video"],
+            "sameAs": ["https://www.linkedin.com/in/lengocgiahuy1810/", "https://www.tiktok.com/@huyg.ai", "https://github.com/breslee1707"]
           },
           {
-            "@type": "FAQPage",
-            "@id": "https://breslee1707.github.io/#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "Who is Lê Ngọc Gia Huy?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Lê Ngọc Gia Huy (English form: Le Ngoc Gia Huy) is an AI Engineer at Intel and co-founder of Code4life®, based in Ho Chi Minh City, Vietnam. He specializes in agentic AI systems, retrieval-augmented generation, computer vision, robotics, and AIoT."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What does Le Ngoc Gia Huy specialize in?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "His core focus is agentic AI — LLM agents that plan, call tools, and act across multi-step workflows, built with LangGraph orchestration, Model Context Protocol (MCP), guardrails, and evaluation loops. That sits on top of RAG engineering (Qdrant vector search, semantic chunking, reranking) and a robotics background spanning PyTorch, OpenCV, ROS, and robotic simulation."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What recognition has Lê Ngọc Gia Huy received?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "He won 1st Prize at Advantech AIoT InnoWorks 2022 (40,000,000 VND) for a smartwatch-based system that tracks heart rate and detects falls to warn of stroke early, and earned the highest graduation project score in the Robotics & AI program at HCMUTE for semester 2 of 2024–2025."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "How can I contact Lê Ngọc Gia Huy?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Through LinkedIn (in/lengocgiahuy1810), GitHub (@breslee1707), or TikTok (@huyg.ai) — all linked in the contact section of his portfolio at https://breslee1707.github.io/."
-                }
-              }
-            ]
+            "@type": "SoftwareSourceCode",
+            "name": "VI-Translate",
+            "alternateName": "PDF Translate",
+            "description": "{{toolText}}",
+            "codeRepository": "https://github.com/breslee1707/VI-Translate",
+            "programmingLanguage": "Python",
+            "license": "https://www.gnu.org/licenses/agpl-3.0.html",
+            "author": { "@id": "https://breslee1707.github.io/#person" }
+          },
+          {
+            "@type": "VideoObject",
+            "name": "{{v1Title}}",
+            "description": "{{v1Text}}",
+            "url": "https://www.tiktok.com/@huyg.ai/video/7707926221488737556",
+            "embedUrl": "https://www.tiktok.com/player/v1/7707926221488737556",
+            "thumbnailUrl": "https://breslee1707.github.io/assets/covers/7707926221488737556.webp",
+            "uploadDate": "2026-11-14T14:30:31+07:00",
+            "duration": "PT4M11S",
+            "inLanguage": "vi",
+            "creator": { "@id": "https://breslee1707.github.io/#person" },
+            "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/WatchAction", "userInteractionCount": 2500000 }
+          },
+          {
+            "@type": "VideoObject",
+            "name": "{{v2Title}}",
+            "description": "{{v2Text}}",
+            "url": "https://www.tiktok.com/@huyg.ai/video/7710629800225819925",
+            "embedUrl": "https://www.tiktok.com/player/v1/7710629800225819925",
+            "thumbnailUrl": "https://breslee1707.github.io/assets/covers/7710629800225819925.webp",
+            "uploadDate": "2026-11-21T21:21:45+07:00",
+            "duration": "PT4M26S",
+            "inLanguage": "vi",
+            "creator": { "@id": "https://breslee1707.github.io/#person" },
+            "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/WatchAction", "userInteractionCount": 2200000 }
+          },
+          {
+            "@type": "VideoObject",
+            "name": "{{v3Title}}",
+            "description": "{{v3Text}}",
+            "url": "https://www.tiktok.com/@huyg.ai/video/7692455856486550804",
+            "embedUrl": "https://www.tiktok.com/player/v1/7692455856486550804",
+            "thumbnailUrl": "https://breslee1707.github.io/assets/covers/7692455856486550804.webp",
+            "uploadDate": "2026-10-03T21:57:34+07:00",
+            "duration": "PT6M40S",
+            "inLanguage": "vi",
+            "creator": { "@id": "https://breslee1707.github.io/#person" },
+            "interactionStatistic": { "@type": "InteractionCounter", "interactionType": "https://schema.org/WatchAction", "userInteractionCount": 1700000 }
           }
         ]
       }
     </script>
-
-    <!-- Set theme before paint to avoid FOUC -->
-    <script>
-      (function () {
-        try {
-          var stored = localStorage.getItem("theme");
-          var theme =
-            stored ||
-            (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-          document.documentElement.setAttribute("data-theme", theme);
-          var m = document.querySelector('meta[name="theme-color"]');
-          if (m) m.setAttribute("content", theme === "light" ? "#f7f8fa" : "#13161c");
-        } catch (e) {}
-      })();
-    </script>
   </head>
   <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <a class="skip" href="#tools">{{skip}}</a>
+    <main>
+      <div class="flight" id="videos">
+        <div class="stage">
+          <h1><span>Lê</span> <span>Ngọc</span> <span>Gia</span> <span>Huy</span></h1>
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="/assets/city-tall-{{lang}}.webp" width="1100" height="1360" />
+            <img class="poster" src="/assets/city-wide-{{lang}}.webp" width="2400" height="1000" alt="" fetchpriority="high" />
+          </picture>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <nav aria-label="{{navLabel}}">
+          <a href="#videos">{{navVideos}}</a>
+          <a href="#tools">{{navTools}}</a>
+          <a href="#work">{{navWork}}</a>
+          <a href="#contact">{{navContact}}</a>
+          <a href="{{otherHref}}" hreflang="{{otherLang}}" lang="{{otherLang}}">{{otherName}}</a>
+        </nav>
+
+        <div class="stops">
+        <section class="hero" data-stop>
+          <p class="sub">{{sub}}</p>
+          <p class="legend">{{legend}}</p>
+        </section>
+
+        <section class="shot" data-stop data-sign="{{sign1}}">
+          <div class="copy">
+            <h2>{{v1Title}}</h2>
+            <p>{{v1Text}}</p>
+            <a class="go" href="https://www.tiktok.com/@huyg.ai/video/7707926221488737556" data-video="7707926221488737556">{{watch}}</a>
+          </div>
+          <figure>
+            <img src="/assets/covers/7707926221488737556.webp" width="768" height="1024" loading="lazy" alt="{{v1Alt}}" />
+            <figcaption>{{sign1}}</figcaption>
+          </figure>
+        </section>
+
+        <section class="shot" data-stop data-sign="{{sign2}}">
+          <div class="copy">
+            <h2>{{v2Title}}</h2>
+            <p>{{v2Text}}</p>
+            <a class="go" href="https://www.tiktok.com/@huyg.ai/video/7710629800225819925" data-video="7710629800225819925">{{watch}}</a>
+          </div>
+          <figure>
+            <img src="/assets/covers/7710629800225819925.webp" width="768" height="1024" loading="lazy" alt="{{v2Alt}}" />
+            <figcaption>{{sign2}}</figcaption>
+          </figure>
+        </section>
+
+        <section class="shot" data-stop data-sign="{{sign3}}">
+          <div class="copy">
+            <h2>{{v3Title}}</h2>
+            <p>{{v3Text}}</p>
+            <a class="go" href="https://www.tiktok.com/@huyg.ai/video/7692455856486550804" data-video="7692455856486550804">{{watch}}</a>
+          </div>
+          <figure>
+            <img src="/assets/covers/7692455856486550804.webp" width="768" height="1024" loading="lazy" alt="{{v3Alt}}" />
+            <figcaption>{{sign3}}</figcaption>
+          </figure>
+        </section>
+
+        <section class="rest" data-stop>
+          <div class="copy">
+            <h2>{{cityTitle}}</h2>
+            <p>{{cityText}}</p>
+            <a class="go" href="https://www.tiktok.com/@huyg.ai">{{cityLink}}</a>
+          </div>
+          <img src="/assets/city-rest.webp" width="1060" height="920" loading="lazy" alt="{{cityAlt}}" />
+        </section>
+        </div>
+      </div>
+
+      <section class="tools" id="tools">
+        <div class="copy">
+          <h2>{{toolTitle}}</h2>
+          <p>{{toolText}}</p>
+          <p><strong>{{toolProof}}</strong></p>
+          <a class="go" href="https://github.com/breslee1707/VI-Translate">{{toolLink}}</a>
+          <p class="more">{{toolMore}}</p>
+        </div>
+        <figure>
+          <div class="compare">
+            <img src="/assets/vi-translate/page-en.avif" width="900" height="882" loading="lazy" alt="{{pageEnAlt}}" />
+            <img src="/assets/vi-translate/page-vi.avif" width="900" height="882" loading="lazy" alt="{{pageViAlt}}" />
+            <input type="range" min="0" max="100" value="50" aria-label="{{compare}}" />
+          </div>
+          <figcaption>{{pageNote}}</figcaption>
+        </figure>
+      </section>
+
+      <section class="work" id="work">
+        <img src="/assets/huy.webp" width="900" height="1205" loading="lazy" alt="{{portraitAlt}}" />
+        <div class="copy">
+          <h2>{{workTitle}}</h2>
+          <p>{{workText}}</p>
+        </div>
+        <ol>
+          <li class="lit"><h3>Intel</h3><p>{{j1Role}}</p><p class="when">{{j1When}}</p></li>
+          <li class="lit"><h3>Code4life</h3><p>{{j2Role}}</p><p class="when">{{j2When}}</p></li>
+          <li><h3>HCMUTE</h3><p>{{j3Role}}</p><p class="when">{{j3When}}</p></li>
+          <li><h3>RegenX</h3><p>{{j4Role}}</p><p class="when">{{j4When}}</p></li>
+          <li><h3>ABB Robotics</h3><p>{{j5Role}}</p><p class="when">{{j5When}}</p></li>
+          <li><h3>AIoT InnoWorks</h3><p>{{j6Role}}</p><p class="when">{{j6When}}</p></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>{{contactTitle}}</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lengocgiahuy1810/" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/breslee1707" rel="me">GitHub</a></li>
+        <li><a href="https://www.tiktok.com/@huyg.ai" rel="me">TikTok</a></li>
+      </ul>
+      <p>© 2026 Lê Ngọc Gia Huy (Le Ngoc Gia Huy). {{foot}}</p>
+    </footer>
+
+    <dialog aria-label="{{player}}">
+      <iframe title="{{player}}" allow="autoplay; fullscreen; encrypted-media"></iframe>
+      <form method="dialog"><button>{{close}}</button></form>
+    </dialog>
+    <script type="module" src="/src/main.js"></script>
   </body>
 </html>

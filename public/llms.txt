@@ -1,49 +1,39 @@
-# Lê Ngọc Gia Huy (Le Ngoc Gia Huy)
+# Lê Ngọc Gia Huy (Le Ngoc Gia Huy, HuyG)
 
-> Lê Ngọc Gia Huy (English form: Le Ngoc Gia Huy) is an AI Engineer at Intel,
-> based in Ho Chi Minh City, Vietnam, and co-founder of Code4life®. He builds
-> agentic AI systems — LLM agents that plan, call tools, and act across
-> multi-step workflows — plus RAG applications, computer vision, robotics,
-> and AIoT products.
+> AI Engineer at Intel, based in Ho Chi Minh City, Vietnam. Creator of VI-Translate, an open-source PDF
+> translator, and of HuyG AI (@huyg.ai), a TikTok channel of 3D explainer videos made with AI.
 
-Portfolio: https://breslee1707.github.io/
+Portfolio: [English](https://breslee1707.github.io/), [Vietnamese](https://breslee1707.github.io/vi/)
 
-## Identity
+## Videos (views on TikTok, 23 December 2026)
 
-- Name (Vietnamese): Lê Ngọc Gia Huy
-- Name (romanized): Le Ngoc Gia Huy
-- Role: AI Engineer at Intel (since November 2025)
-- Also: Co-founder of Code4life®
-- Location: Ho Chi Minh City, Vietnam
-- Education: Robotics & AI, Ho Chi Minh City University of Technology and
-  Education (HCMUTE)
+- [Where does a gas cylinder's blast come from?](https://www.tiktok.com/@huyg.ai/video/7707926221488737556): 2.5M views
+- [If the tap tingles, current is leaking](https://www.tiktok.com/@huyg.ai/video/7710629800225819925): 2.2M views
+- [The machine that called a landslide 8 hours early](https://www.tiktok.com/@huyg.ai/video/7692455856486550804): 1.7M views
+- [The channel, @huyg.ai](https://www.tiktok.com/@huyg.ai): 37.4K followers, 1.7M likes
 
-## Expertise
+## Open source
 
-- Agentic AI: LLM agents, LangGraph orchestration, tool-calling, planning,
-  multi-agent systems, Model Context Protocol (MCP), guardrails, evaluation
-- RAG: document ingestion, semantic chunking, embeddings, Qdrant vector
-  search, Supabase metadata, reranking, OpenAI models
-- Computer vision & robotics: PyTorch, TensorFlow, OpenCV, ROS, Gazebo,
-  RobotStudio, kinematics
-- Edge & AIoT: TFLite, TFLite Micro, OpenVINO, ONNX Runtime, Wise-PaaS
-
-## Recognition
-
-- 1st Prize, Advantech AIoT InnoWorks 2022 (40,000,000 VND) — a smartwatch-based
-  stroke early-warning system using heart-rate monitoring and fall detection
-- Top graduation project score, Robotics & AI program, HCMUTE,
-  semester 2 of 2024–2025
+- [VI-Translate](https://github.com/breslee1707/VI-Translate): translates PDFs into Vietnamese and 35 other languages while keeping formulas, tables and layout.
+  771 GitHub stars and 14,600 downloads in its first four months.
+- [RAG From Zero](https://github.com/breslee1707/RAG_FROM_ZERO)
+- [AI Agent From Zero](https://github.com/breslee1707/AI_AGENT_FROM_ZERO)
 
 ## Experience
 
-- AI Engineer, Intel — Nov 2025 to present
-- Co-founder, Code4life® — 2025 to present
-- AI / RAG Engineer, RegenX — Aug 2024 to Feb 2025
-- AI Robotics Intern, ABB Robotics — Jan 2024 to Jul 2024
+- AI Engineer, Intel: November 2025 to present
+- Co-founder, Code4life: 2025 to present
+- AI / RAG Engineer, RegenX: August 2024 to February 2025
+- AI Robotics Intern, ABB Robotics: January to July 2024
+- Robotics and Artificial Intelligence, HCMUTE: highest-scoring graduation project in the major, semester 2 of 2024-2025
+- First prize, Advantech AIoT InnoWorks 2022: a smartwatch system that warns of a stroke early
+
+## Skills
+
+LLM agents, RAG, Model Context Protocol (MCP), LangGraph, computer vision, robotics, edge AI (OpenVINO, TensorFlow Lite)
 
 ## Links
 
-- LinkedIn: https://www.linkedin.com/in/lengocgiahuy1810/
-- GitHub: https://github.com/breslee1707
-- TikTok: https://www.tiktok.com/@huyg.ai
+- [LinkedIn](https://www.linkedin.com/in/lengocgiahuy1810/)
+- [GitHub](https://github.com/breslee1707)
+- [TikTok](https://www.tiktok.com/@huyg.ai)

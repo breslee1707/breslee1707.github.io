@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://breslee1707.github.io/</loc>
-    <lastmod>2026-07-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://breslee1707.github.io/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://breslee1707.github.io/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://breslee1707.github.io/" />
+    <image:image><image:loc>https://breslee1707.github.io/assets/huy.webp</image:loc></image:image>
+    <image:image><image:loc>https://breslee1707.github.io/assets/og-image.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://breslee1707.github.io/vi/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://breslee1707.github.io/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://breslee1707.github.io/vi/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://breslee1707.github.io/" />
+    <image:image><image:loc>https://breslee1707.github.io/assets/huy.webp</image:loc></image:image>
+    <image:image><image:loc>https://breslee1707.github.io/assets/og-image.png</image:loc></image:image>
   </url>
 </urlset>

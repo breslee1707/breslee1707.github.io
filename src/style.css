@@ -1,0 +1,166 @@
+@import '@fontsource/be-vietnam-pro/400.css';
+@import '@fontsource/be-vietnam-pro/700.css';
+@import '@fontsource-variable/big-shoulders/wght.css';
+
+:root {
+  --ink: #0d0e0f;
+  --fog: #e4e5e3;
+  --concrete: #b4b6b5;
+  --steel: #1e2021;
+  --gold: #f7c600;
+  --edge: clamp(1.25rem, 4vw, 4rem);
+  --display: 'Big Shoulders Variable', 'Be Vietnam Pro', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { font: 400 1.0625rem/1.6 'Be Vietnam Pro', sans-serif; color: var(--ink); background: var(--fog); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+::selection { background: var(--gold); color: var(--ink); }
+
+h1, h2, h3 { font-family: var(--display); font-weight: 800; text-wrap: balance; }
+h2 { font-size: clamp(2.5rem, 4.4vw, 4.25rem); line-height: 1.04; letter-spacing: -0.005em; }
+:lang(vi) h2 { line-height: 1.16; }
+.copy > * + * { margin-top: 1.1rem; }
+.copy p { max-width: 34rem; text-wrap: pretty; }
+
+.go {
+  display: inline-block; padding: 0.7rem 1.15rem; background: var(--gold); font-weight: 700; text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+}
+.go:hover { background: var(--ink); color: var(--gold); }
+.skip { position: absolute; left: var(--edge); top: -4rem; z-index: 9; background: var(--gold); padding: 0.6rem 1rem; }
+.skip:focus { top: 1rem; }
+
+/* ---------- the flight ---------- */
+
+/* Inside the stage: name 1, scene 2. The scene has a transparent sky, so towers and clouds cover the name. */
+.flight { position: relative; isolation: isolate; display: grid; }
+.stage, .stops { grid-area: 1 / 1; min-width: 0; }
+.stage {
+  --horizon: 72%;
+  position: relative; height: 100svh; overflow: hidden;
+  background: linear-gradient(#8f9497, #c3c6c6 calc(var(--horizon) * 0.62), var(--fog) var(--horizon));
+}
+.live .stage { position: sticky; top: 0; }
+.stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; opacity: 0; transition: opacity 0.9s; }
+.live .stage canvas { opacity: 1; }
+.poster { position: absolute; z-index: 2; left: 50%; width: auto; max-width: none; transform: translateX(-50%); transition: opacity 0s 0.9s; }
+.live .poster { opacity: 0; }
+
+/* The hero is one fixed composition measured in --u; city.js uses the same numbers for its camera. */
+h1 { --u: min(100svh / 11.8, 100vw / 19); position: absolute; inset: 0; z-index: 1; font-size: calc(var(--u) * 2.14); line-height: 1; text-transform: uppercase; }
+h1 span { position: absolute; top: calc(72% - var(--u) * 2.42); transform: translateX(-50%); }
+h1 span:nth-child(1) { left: calc(50% - var(--u) * 8.26); }
+h1 span:nth-child(2) { left: calc(50% - var(--u) * 2.84); }
+h1 span:nth-child(3) { left: calc(50% + var(--u) * 2.84); }
+h1 span:nth-child(4) { left: calc(50% + var(--u) * 7.54); }
+.poster { --u: min(100svh / 11.8, 100vw / 19); height: calc(var(--u) * 11.8); top: calc(72svh - var(--u) * 11.8 * 0.72); }
+
+nav { position: absolute; z-index: 4; inset: 0 0 auto; display: flex; justify-content: flex-end; gap: clamp(1rem, 2.4vw, 2.25rem); padding: 1.1rem var(--edge); }
+nav a { text-decoration: none; padding: 0.4rem 0; }
+nav a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+nav a:last-child { font-weight: 700; }
+
+.flight section { position: relative; z-index: 3; min-height: 100svh; display: flex; align-items: center; padding: 5rem var(--edge); }
+.flight .hero { align-items: flex-end; justify-content: space-between; gap: 2rem 4rem; padding-bottom: clamp(1.5rem, 4svh, 3rem); }
+.sub { font-size: clamp(1.125rem, 1.45vw, 1.4rem); line-height: 1.45; max-width: 33rem; text-wrap: pretty; }
+.legend { max-width: 21rem; font-size: 0.9375rem; line-height: 1.5; text-wrap: pretty; }
+.shot .copy { width: min(34rem, 36vw); }
+.shot h2 { font-size: clamp(2.4rem, 3.9vw, 4.4rem); }
+/* a bank of mist behind the copy, so a neighbouring sign never runs into it */
+.copy { position: relative; }
+.live .shot::before { content: ''; position: absolute; inset: 0 42% 0 0; background: linear-gradient(90deg, var(--fog) 32%, transparent); mask: linear-gradient(transparent 4%, #000 42%); }
+.live .shot:nth-of-type(3)::before { inset: 0 0 0 42%; rotate: y 180deg; }
+.shot:nth-of-type(3) { justify-content: flex-end; }
+.flight .rest { min-height: 120svh; }
+.rest .copy { width: min(27rem, 26vw); }
+
+/* stills, for when the 3D scene is not running */
+.shot figure { margin-left: auto; background: var(--gold); border: 5px solid var(--steel); }
+.shot:nth-of-type(3) figure { order: -1; margin: 0 auto 0 0; }
+.shot figure img { height: min(68svh, 40rem); width: auto; }
+.shot figcaption { padding: 0.5rem 1rem 0.6rem; font-weight: 700; font-size: 1.75rem; line-height: 1.2; }
+.rest > img { flex: 1; min-width: 0; margin-left: 3rem; }
+.live .flight figure, .live .rest > img { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); border: 0; }
+.live .flight figure img, .live .rest > img { object-fit: cover; }
+
+/* ---------- tools ---------- */
+
+.tools { position: relative; z-index: 1; display: grid; grid-template-columns: 5fr 6fr; gap: clamp(2rem, 7vw, 7rem); align-items: center; padding: clamp(4rem, 12vh, 8rem) var(--edge); background: var(--fog); }
+.tools::before { content: ''; position: absolute; inset: auto 0 100%; height: 20svh; background: linear-gradient(transparent, var(--fog)); pointer-events: none; }
+.tools strong { font-size: 1.25rem; line-height: 1.4; }
+.tools .more { padding-top: 1.5rem; }
+.tools figure { justify-self: center; width: min(100%, 36rem); }
+.compare { --at: 50%; position: relative; background: #fff; box-shadow: 0 2rem 4rem -1.5rem rgb(13 14 15 / 0.35); }
+.compare img { width: 100%; }
+.compare img + img { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--at)); }
+.compare::before { content: ''; position: absolute; z-index: 1; inset: 0 auto 0 calc(var(--at) - 2px); width: 4px; background: var(--gold); }
+.compare::after { content: '\2194'; position: absolute; z-index: 1; left: var(--at); top: 50%; translate: -50% -50%; width: 3rem; height: 3rem; display: grid; place-items: center; background: var(--gold); font-size: 1.5rem; font-weight: 700; }
+.compare input { position: absolute; z-index: 2; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
+.compare:has(:focus-visible) { outline: 3px solid var(--ink); outline-offset: 4px; }
+figcaption { padding-top: 0.9rem; font-size: 0.875rem; }
+
+/* ---------- work: a building, lit where someone is still in ---------- */
+
+.work { display: grid; grid-template-columns: 5fr 7fr; padding: clamp(3rem, 8vh, 6rem) var(--edge) clamp(4rem, 12vh, 8rem); }
+.work > img { width: 100%; height: 100%; max-height: 46rem; object-fit: cover; object-position: 50% 62%; }
+.work .copy { align-self: center; padding: 2rem 0 2rem clamp(2rem, 6vw, 6rem); }
+.work ol { grid-column: 1 / -1; list-style: none; padding: 6px; display: grid; gap: 6px; background: var(--concrete); }
+.work li {
+  display: grid; grid-template-columns: 5fr 7fr 3fr; gap: 1.5rem; align-items: center; padding: 1.35rem clamp(1rem, 2.5vw, 2.25rem);
+  color: #dfe1df; background: var(--steel);
+}
+.work li.lit { color: var(--ink); background: var(--gold); }
+.work h3 { font-size: clamp(2rem, 3.4vw, 3.25rem); line-height: 1; }
+.work .when { text-align: right; }
+
+/* ---------- contact ---------- */
+
+footer { background: var(--gold); padding: clamp(3.5rem, 11vh, 7rem) var(--edge) 1.75rem; }
+footer h2 { max-width: 18ch; font-size: clamp(2.75rem, 6.4vw, 6rem); }
+footer ul { list-style: none; padding: 0; margin: 2.25rem 0 clamp(3rem, 9vh, 6rem); display: flex; flex-wrap: wrap; gap: 0.75rem; }
+footer li a { display: block; padding: 0.8rem clamp(1rem, 3vw, 1.4rem); background: var(--ink); color: var(--gold); font-weight: 700; font-size: 1.125rem; text-decoration: none; transition: background 0.2s, color 0.2s; }
+footer li a:hover { background: #fff; color: var(--ink); }
+footer p { font-size: 0.875rem; }
+
+dialog { width: min(94vw, 68rem); height: min(82svh, 40rem); margin: auto; padding: 0; border: 0; background: #000; overflow: visible; }
+dialog::backdrop { background: rgb(13 14 15 / 0.8); }
+dialog iframe { width: 100%; height: 100%; border: 0; }
+dialog button { position: absolute; right: 0; bottom: 100%; padding: 0.6rem 1.1rem; border: 0; background: var(--gold); color: var(--ink); font: 700 1rem 'Be Vietnam Pro', sans-serif; cursor: pointer; }
+
+/* ---------- portrait frames ---------- */
+
+@media (max-aspect-ratio: 1/1) {
+  .stage { --horizon: 56%; }
+  .poster { --u: min(100svh / 17, 100vw / 7.4); height: calc(var(--u) * 17); top: calc(56svh - var(--u) * 17 * 0.56); }
+  :root { --name: min(27vw, 12.6svh); }
+  h1 { inset: 56svh auto auto var(--edge); z-index: 3; font-size: var(--name); line-height: 1.1; white-space: nowrap; }
+  h1 span { position: static; transform: none; }
+  h1 span:nth-child(2)::after { content: '\A'; white-space: pre; }
+  .sub { position: absolute; top: calc(56svh + var(--name) * 2.2 + 0.75rem); padding-right: var(--edge); font-size: clamp(0.95rem, 2.1svh, 1.25rem); }
+  .legend { display: none; }
+  .shot .copy, .rest .copy { width: 100%; }
+  .live .flight .shot { align-items: flex-end; padding-bottom: 6svh; background: linear-gradient(transparent 53%, var(--fog) 62% 93%, transparent); }
+  .flight .rest { min-height: 116svh; padding-top: calc(4.25rem + 8svh); }
+  .live .flight .rest { align-items: flex-start; background: linear-gradient(transparent, var(--fog) 13% 32%, transparent 46%); }
+  .live .shot:nth-of-type(n)::before { display: none; }
+  :root:not(.live) .flight section:not(.hero) { flex-direction: column; justify-content: center; align-items: flex-start; gap: 1.5rem; padding-block: 1rem; }
+  :root:not(.live) .flight section:not(.hero) > :not(.copy) { order: -1; margin: 0; flex: none; }
+  .shot figure img { height: 40svh; }
+}
+@media (max-width: 56rem) {
+  .tools, .work { grid-template-columns: 1fr; }
+  .work .copy { padding: 2rem 0; }
+  .work > img { max-height: 80svh; }
+  .work li { grid-template-columns: 1fr auto; gap: 0.35rem 1rem; }
+  .work li p:not(.when) { grid-column: 1 / -1; grid-row: 2; }
+}
+@media (max-width: 30rem) {
+  nav a:nth-child(-n + 2) { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
